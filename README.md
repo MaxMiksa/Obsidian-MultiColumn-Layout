@@ -129,5 +129,8 @@ Any questions or suggestions? Please contact Zheyuan (Max) Kong (Carnegie Mellon
 Zheyuan (Max) Kong: kongzheyuan@outlook.com | zheyuank@tepper.cmu.edu
 GitHub: https://github.com/MaxMiksa/Obsidian-MultiColumn-Layout
 
-<!-- Global view counter -->
-<img src="https://komarev.com/ghpvc/?username=MaxMiksa&color=ffa657&style=flat-square&label=VIEWS" width="1" height="1" alt="" />
+<!-- Project view counter -->
+<img src="https://count.getloli.com/@MaxMiksa-Obsidian-MultiColumn-Layout?theme=3d-num&length=7&darkmode=auto&scale=0.6" alt="Views" />
+
+<!-- Global view counter (aggregates into MaxMiksa profile README) -->
+<img src="https://count.getloli.com/@MaxMiksa?theme=3d-num&length=7&darkmode=auto" width="1" height="1" alt="" />
